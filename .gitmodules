@@ -1,3 +1,9 @@
 [submodule "extra_street_signs"]
 	path = extra_street_signs
 	url = https://github.com/2424barrier/extra_street_signs.git
+[submodule "extra_street_markings"]
+	path = extra_street_markings
+	url = https://codeberg.org/2424barrier/extra_street_markings.git
+[submodule "extra_street_poles"]
+	path = extra_street_poles
+	url = https://codeberg.org/2424barrier/extra_street_poles.git
